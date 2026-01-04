@@ -1,0 +1,9 @@
+com\abc\crud\CRUD.class
+com\abc\crud\EmployeesProject\Employee.class
+com\abc\crud\Main.class
+com\abc\crud\service\StudentService.class
+com\abc\crud\entity\Student.class
+com\abc\crud\EmployeesProject\EmployeeConnection.class
+com\abc\crud\EmployeesProject\EmployeeService.class
+com\abc\crud\EmployeesProject\MainEmployee.class
+com\abc\crud\repository\DatabaseConnection.class
